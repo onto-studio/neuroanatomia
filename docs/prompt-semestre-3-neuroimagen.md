@@ -136,7 +136,7 @@ Propuestas sin hacer, para cuando haya fuente: artefactos de adquisición (B₀ 
 
 Comparte una captura.
 
-**Fase 4: cierre.** Haz un commit local, sin push. Muéstrame el resumen (unidades, preguntas, fuentes, pendientes) y **pregunta antes de hacer push** al repo público `ontoterrorist/neuroanatomia`.
+**Fase 4: cierre.** Haz un commit local, sin push. Muéstrame el resumen (unidades, preguntas, fuentes, pendientes) y **pregunta antes de hacer push** al repo público `onto-studio/neuroanatomia`.
 
 ## 9. Si el semestre ya existe
 

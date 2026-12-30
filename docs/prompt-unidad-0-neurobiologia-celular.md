@@ -124,7 +124,7 @@ Sigue el formato de `data/curso-1.js`:
 
 Comparte una captura.
 
-**Fase 4: cierre.** Haz un commit local, sin push. Muéstrame el resumen (lecciones, preguntas, número de fuentes, lista de pendientes) y **pregunta antes de hacer push** al repo público `ontoterrorist/neuroanatomia`.
+**Fase 4: cierre.** Haz un commit local, sin push. Muéstrame el resumen (lecciones, preguntas, número de fuentes, lista de pendientes) y **pregunta antes de hacer push** al repo público `onto-studio/neuroanatomia`.
 
 ## 8. Qué entregar
 

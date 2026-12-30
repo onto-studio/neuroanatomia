@@ -2,7 +2,7 @@
 
 Atlas interactivo en 3D para aprender **neuroanatomía funcional**, de la anatomía macroscópica a la molécula. Aplicación web estática, en español, sin servidor ni registro.
 
-**Abrir:** https://ontoterrorist.github.io/neuroanatomia/
+**Abrir:** https://onto-studio.github.io/neuroanatomia/
 
 ## Qué contiene
 
